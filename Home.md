@@ -5,4 +5,4 @@
 - Release tags are named `libde265-2.2.x.y/2.2.x`.
 
 ## Windows release
-To create Windows packages (32/64bit) of a release, checkout the release tag `2.2.x/libde265-N` and run `vagrant up` in the checkout. The packages will be created in `build_result/<current-timestamp>`.
+To create Windows packages (32/64bit) of a release, checkout the release tag `libde265-2.2.x.y/2.2.x` and run `vagrant up` in the checkout. The packages will be created in `build_result/<current-timestamp>`.
